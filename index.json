@@ -107,5 +107,23 @@
       }
     ]
   }
+    {
+    "name": "Aniyomi: CosplayTele",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.cosplaytele",
+    "apk": "aniyomi-all.cosplaytele-v14.3.apk",
+    "lang": "all",
+    "code": 3,
+    "version": "14.3",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Cosplay Tele",
+        "lang": "all",
+        "id": "8016727706963226869",
+        "baseUrl": "https://www.cosplaytele.com",
+        "versionId": 1
+      }
+    ]
+  }
 
 ]
